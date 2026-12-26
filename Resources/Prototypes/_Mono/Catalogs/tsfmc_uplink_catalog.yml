@@ -165,7 +165,7 @@
   description: uplink-security-research65000-desc
   productEntity: ResearchDisk65000
   cost:
-    FederationMilitaryCredit: 30
+    FederationMilitaryCredit: 40
   categories:
     - UplinkSecurityUtility
   conditions:
