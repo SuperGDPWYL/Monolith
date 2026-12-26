@@ -159,6 +159,9 @@ uplink-pirate-kanabou-desc = A weapon for those who wish to forgo subtlety. Part
 uplink-pirate-ak-name = AKM
 uplink-pirate-ak-desc = An iconic weapon of war. Uses 7.62x39mm ammo.
 
+uplink-pirate-ak220-name = AK-220
+uplink-pirate-ak220-desc = An old, antiquated SMG once used by the USSP.
+
 uplink-pirate-panzero-name = MANPAT "Panzero" AT
 uplink-pirate-panzero-desc = A disposable anti-tank launcher. Annihilates blasphemous constructs.
 
@@ -353,6 +356,9 @@ uplink-pirate-shrapnelgrenade-desc = A grenade that releases a large burst of le
 
 uplink-pirate-explosivegrenade-name = Explosive Grenade
 uplink-pirate-explosivegrenade-desc = A grenade that causes a large explosion, damaging infrastructure and personnel nearby.
+
+uplink-pirate-dirtybomb-name = Dirty Bomb
+uplink-pirate-dirtybomb-desc = A device which degrades into highly radioactive sludge. The Vanguard's combat suits are highly resistant to it; the heretics, less so.
 
 # MARK: $Gambling$
 
